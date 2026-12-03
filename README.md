@@ -28,6 +28,10 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
+### 🚀 Projects
+
+- **[AI Research Assistant](https://github.com/Zulfikar555/ai-research-assistant)** — Multi-agent academic research platform (Laravel 12 + Vue 3): journal search, metadata validation, AI literature analysis, Mendeley sync, and a Telegram bot.
+
 ### 📊 GitHub Stats
 
 <div align="center">
