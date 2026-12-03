@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building **SIHADIR** — a teacher attendance system with Laravel (one-click PDF/Excel recaps)
+- 🔭 Currently building **SIHADIR** a teacher attendance system with Laravel (one-click PDF/Excel recaps)
 - 💡 Open to collaborating on web projects
 
 ### 🛠️ Tech Stack
