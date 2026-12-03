@@ -2,7 +2,7 @@
 
 # Zulfikar Ahmad
 
-### Web Developer from Indonesia 🇮🇩
+### 🇮🇩
 
 *Laravel • PHP • JavaScript — building things, learning in public.*
 
