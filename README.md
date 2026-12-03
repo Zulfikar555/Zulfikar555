@@ -1,7 +1,5 @@
 <div align="center">
 
-# Zulfikar Ahmad
-
 ### 🇮🇩
 
 *Laravel • PHP • JavaScript — building things, learning in public.*
